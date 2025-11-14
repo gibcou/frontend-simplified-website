@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+  line-height: 1.6;
+}
+
+/* Header and Navigation */
+header {
+  padding: 20px 0;
+  border-bottom: 2px solid #333;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  animation: textColorCycle 4s ease-in-out infinite;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ff6600;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  animation: linkColorPulse 3s ease-in-out infinite alternate;
+}
+
+.nav-links a:hover {
+  color: #ff2d55;
+}
+
+/* Main Content */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section */
+#hero {
+  text-align: center;
+  padding: 80px 0;
+}
+
+#hero h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: lightblue;
+  font-style: italic;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #ff6600, #ff2d55);
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  animation: none;
+}
+
+/* Sections */
+section {
+  padding: 60px 0;
+  border-bottom: 1px solid #333;
+}
+
+section:last-child {
+  border-bottom: none;
+}
+
+section h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  text-align: center;
+  animation: textColorCycle 4s ease-in-out infinite;
+}
+
+section p {
+  font-size: 18px;
+  color: lightblue;
+  max-width: 800px;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+/* How To Section */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.step {
+  background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #333;
+  transition: transform 0.3s ease;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+.step h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #ff6600;
+  font-weight: 600;
+}
+
+.step p {
+  font-size: 16px;
+  color: lightblue;
+  text-align: left;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .nav-links {
+    gap: 20px;
+  }
+  
+  #hero h2 {
+    font-size: 24px;
+  }
+  
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  /* Animate the heading text color */
+  animation: textColorCycle 4s ease-in-out infinite;
+}
+
+p {
+  font-size: 18px;
+  font-style: italic;
+  color: lightblue;
+}
+
+a {
+  text-decoration: none;
+  color: #ff6600;
+  font-weight: 600;
+  /* Smoothly pulse the link color */
+  animation: linkColorPulse 3s ease-in-out infinite alternate;
+}
+
+/* Keyframes for color-changing animations */
+@keyframes textColorCycle {
+  0%   { color: #ff3b30; }   /* red */
+  33%  { color: #ffcc00; }   /* yellow */
+  66%  { color: #34c759; }   /* green */
+  100% { color: #007aff; }   /* blue */
+}
+
+@keyframes linkColorPulse {
+  0%   { color: #ff6600; }
+  50%  { color: #ff2d55; }
+  100% { color: #5856d6; }
+}
